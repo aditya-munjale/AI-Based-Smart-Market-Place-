@@ -1,0 +1,8 @@
+1. Auth Service 
+
+Jest - for testing code so that old code can not affect by new written code
+Test driven development 
+
+- before commiting to production level all test cases should be passed
+- test case pass for each API/feature 
+- Husky Tool => if any test case is not passing out it does not allow to commit on production 
